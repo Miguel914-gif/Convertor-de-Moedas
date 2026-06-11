@@ -1,0 +1,33 @@
+
+body {
+    font-family: Arial;
+    background: lightgray;
+    text-align: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.box {
+    background: rgb(80, 108, 236);
+    padding: 15px;
+    width: 350px;
+    border-radius: 30px;
+    margin: auto;
+    border: 5px solid black;
+}
+
+input, select {
+    width: 100%;
+    margin: 5px 0;
+    border-radius: 30px;
+}
+
+#button {
+    background: black;
+    color: white;
+    width: 400px;
+}
+
+#display {
+    margin-top: 10px;
+}

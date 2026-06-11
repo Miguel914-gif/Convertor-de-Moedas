@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <input type="number" id="moeda">
+        <select id="convertendo">
+            <option value="BRL">BRL - Real</option>
+            <option value="USD">USD - Dólar</option>
+            <option value="GBP">GBP - Libra Esterlina</option>
+            <option value="CNY">CNY - Yuan</option>
+            <option value="JPY">JPY - Iene</option>
+        </select>
+        <select id="convertido">
+            <option value="USD">USD - Dólar</option>
+            <option value="BRL">BRL - Real</option>
+            <option value="GBP">GBP - Libra Esterlina</option>
+            <option value="CNY">CNY - Yuan</option>
+            <option value="JPY">JPY - Iene</option>
+        </select>
+    </div>    
+
+    <input type="button" value="Converter" id="button">
+    <p id="display"></p>
+
+    <script src="api.js"></script>
+</body>
+</html>
